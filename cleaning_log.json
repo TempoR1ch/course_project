@@ -1,0 +1,36 @@
+{
+  "source_file": "autokz2019.csv",
+  "rows_read": 39966,
+  "columns_read": 25,
+  "fully_empty_rows_removed": 0,
+  "exact_duplicate_rows_removed": 18717,
+  "rows_after_exact_deduplication": 21249,
+  "mercur_dealer_rows_mapped": 386,
+  "dropped_columns": [
+    "Модификация",
+    "Сегмент",
+    "Наименование дилерского центра",
+    "Тип клиента",
+    "Форма расчета",
+    "Сегментация Eng",
+    "Локализация производства"
+  ],
+  "renault_shifted_rows_repaired": 27,
+  "non_displacement_engine_values_set_missing": 4,
+  "chevrolet_niva_engine_values_fixed": 25,
+  "engine_volume_missing_after_cleaning": 2297,
+  "unmapped_country_rows": 0,
+  "missing_quantity_filled_with_zero": 6,
+  "max_abs_sales_price_quantity_error": 0.0007,
+  "rows_final": 21249,
+  "columns_final": 18,
+  "missing_values_final": {
+    "model_year": 233,
+    "fuel_type": 1888,
+    "engine_volume_l": 2297,
+    "transmission_type": 1892,
+    "drive_type": 2292
+  },
+  "quantity_sum_net": 35124,
+  "sales_usd_net": 814122644.5645411
+}
